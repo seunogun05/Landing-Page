@@ -1,6 +1,6 @@
 body{
 
-font-family: Roboto;
+font-family: 'Roboto', sans-serif;
 }
 
 .begin{
@@ -133,16 +133,69 @@ display: flex;
 flex-direction: column;
 align-items: center;
 background-color: #e5e7eb;
-font-weight: bold;
-font-size: 20px;
+padding: 50px;
+margin-top: 50px;
 
 
 }
 
 .thor h2{
-font-weight: 300;
+font-weight: lighter;
 font-size: 36px;
-color: #1f2937;
+color: #3b4653;
 font-style: italic;
+margin-bottom: 0;
 
+}
+
+.thor p{
+text-align: right;
+width: 800px;
+font-weight: bold;
+margin-top: 0;
+font-size: 24px;
+color: #111c29;
+
+}
+
+.action{
+display: flex;
+justify-content: space-around;
+background-color: #3882f6;
+margin:100px 400px;
+border-radius: 8px;
+height: 150px;
+align-items: center;
+padding: auto  ;
+
+
+}
+
+.action button{
+
+
+border-radius: 8px;
+color: #F9FAF8;
+
+font-size: 16px;
+font-weight: bolder;
+border: 2px solid white;
+cursor: pointer;
+
+
+}
+
+
+.action p{
+
+   font-size: 24px;
+   color: white; 
+}
+
+footer{
+
+   background-color: #1F2937;
+   color: white;
+   text-align: center;
+   padding: 40px 0;
 }
